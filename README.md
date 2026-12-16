@@ -29,4 +29,4 @@ TypeScript, React, Next.js, Three.js and GSAP on the front. Python, PostgreSQL a
 
 <img src="assets/year.svg" width="100%" alt="The last 12 months of contributions, drawn as a ribbon that opens up in busy weeks">
 
-<sub>Each step is a week. The ribbon opens when the week was busy.</sub>
+<sub>Each step is a week. The ribbon opens when the week was busy. Redrawn every day.</sub>
